@@ -26,3 +26,7 @@ I’m learning to run small language models on my computer, check their answers,
 ## Record what you learned
 
 For each run, jot down the model tag, what you changed in the prompt, one thing the model got right, and any detail it invented or missed. A couple of sentences is enough.
+
+## Next exercise
+
+[Download a Qwen 3B model from Hugging Face](hugging-face.md) and compare its answers with the model from the first session.
