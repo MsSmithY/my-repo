@@ -11,6 +11,8 @@ select, label { display: block; }
 blockquote { margin: 1rem 0; padding: .8rem 1rem; background: #edf3ec; border-left: .25rem solid #659581; }
 fieldset { margin: 1rem 0; padding: .75rem; border: 1px solid #aebeb4; }
 fieldset label { cursor: pointer; padding: .4rem; }
+fieldset label:focus-within { outline: 2px solid #155a4d; outline-offset: 1px; }
+fieldset label:has(input:checked) { background: #e0eee5; font-weight: 600; }
 button { background: #155a4d; color: white; border: none; border-radius: .3rem; cursor: pointer; }
 :focus-visible { outline: 3px solid #9c4c15; outline-offset: 2px; }
 footer { padding: 1.25rem 0; }
