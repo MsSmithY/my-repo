@@ -30,3 +30,9 @@ For each run, jot down the model tag, what you changed in the prompt, one thing 
 ## Next exercise
 
 [Download a Qwen 3B model from Hugging Face](hugging-face.md) and compare its answers with the model from the first session.
+
+## Browser exercises
+
+Download the repository and open `lab/index.html` in a browser. Choose an exercise,
+read its source, select an answer and check the explanation. Switching exercises keeps
+your progress until you reload the page. The exercises work offline without a model or API key.
